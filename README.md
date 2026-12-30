@@ -6,6 +6,17 @@
 
 **Lean 4 Formalization of the OMARWA Sequence $T_k = 6 \cdot 2^k + 1$ (OEIS [A004119](https://oeis.org/A004119))**
 
+> **2026-12-28 Release Notice (`Zenodo v2.3` · `Lean v4.36.0 / Mathlib v4.36.0`):**
+> This public repository preserves the original March 2026 `OmarwaCore` v1.0 Lean 4 formalization (`10.5281/zenodo.19035570`).
+> The actively maintained, post-soundness-patch **`Lean v4.36.0 / Mathlib v4.36.0`** clean-room corpus and **NEDENEDEN v0.3.0** assurance suite are published under **Apache-2.0 / CC-BY-4.0** with full FAIR4RS metadata:
+>
+> - **Latest Clean-Room Archive (`Zenodo v2.3`, `2026-12-28`):** [DOI `10.5281/zenodo.25714964`](https://doi.org/10.5281/zenodo.25714964) (`40` Lean modules, `308` theorems, `387` theorems+lemmas, `453` top-level declarations, `196 [K]` = `190 [A]` [`142 [T]` `74.74%` strict universal + `48 [H]` `25.26%` concrete/finite] + `6 [B]` [`3,770` pytest assertions], `30 [N]` negative-ledger records with `I_negatif = 0`, `0 sorry`, `0 native_decide`, standard Lean axioms only)
+> - **Concept DOI (Always Resolves to Latest):** [`10.5281/zenodo.24605456`](https://doi.org/10.5281/zenodo.24605456)
+> - **Prior Frozen Release (`Zenodo v2.2`, `2026-12-12`, `Lean v4.29.0`):** [`10.5281/zenodo.25095465`](https://doi.org/10.5281/zenodo.25095465)
+> - **Companion Preprints:** Paper P3 ([`10.5281/zenodo.24698061`](https://doi.org/10.5281/zenodo.24698061)) · Paper P6 ([`10.5281/zenodo.24727007`](https://doi.org/10.5281/zenodo.24727007))
+> - **NEDENEDEN v0.3.0 Assurance Toolkit (Apache-2.0):** [https://github.com/O-N-A-R-A-N-O/nedeneden](https://github.com/O-N-A-R-A-N-O/nedeneden)
+> - **Public Verification Portal:** [https://tevfik.org.tr](https://tevfik.org.tr)
+
 | Metric | Value |
 |--------|-------|
 | Lean 4 | v4.29.0-rc3 |
